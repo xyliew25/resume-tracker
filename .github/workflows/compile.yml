@@ -23,7 +23,7 @@ jobs:
 
     - name: Check number of pages
       run: |
-        PAGES=$(pdfinfo resume.pdf | grep Pages | awk '{print $2}')
+        PAGES=$(pdfinfo build/resume.pdf | grep Pages | awk '{print $2}')
         if [ "$PAGES" -gt 1 ]; then
           echo "PDF has $PAGES pages, which is more than 1."
           exit 1
@@ -33,4 +33,4 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: Resume
-        path: resume.pdf
+        path: build/resume.pdf
