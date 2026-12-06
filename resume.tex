@@ -1,6 +1,11 @@
 \documentclass{article}
 \usepackage[a4paper, total={7.25in, 10.5in}]{geometry}
 \usepackage{hyperref}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{0645AD}  % typical web link blue
+\hypersetup{colorlinks=true, urlcolor=linkblue, linkcolor=linkblue}
+\usepackage[normalem]{ulem}  % \uline: underline without changing \emph
+\newcommand{\link}[2]{\href{#1}{\uline{#2}}}
 \usepackage{helvet}  % Arial font
 \renewcommand{\familydefault}{\sfdefault}
 \usepackage{enumitem}  % http://ctan.org/pkg/enumitem
@@ -18,8 +23,8 @@
 
     xinyi2503@gmail.com \textbar\
     +65 9339 2866 \textbar\
-    \href{https://github.com/xyliew25}{GitHub} \textbar\
-    \href{https://linkedin.com/in/xyliew}{LinkedIn} \\
+    \link{https://github.com/xyliew25}{GitHub} \textbar\
+    \link{https://linkedin.com/in/xyliew}{LinkedIn} \\
 \end{center}
 
 \section*{EXPERIENCE}
