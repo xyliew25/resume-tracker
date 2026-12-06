@@ -5,7 +5,11 @@
 \renewcommand{\familydefault}{\sfdefault}
 \usepackage{enumitem}  % http://ctan.org/pkg/enumitem
 \setlist[itemize]{noitemsep, topsep=0pt}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{0pt}
 \pagestyle{empty}  % remove page number
+\usepackage[none]{hyphenat}  % disable hyphenation
+\sloppy  % allow wider word spacing instead of overflowing the margin
 
 \begin{document}
 
@@ -16,24 +20,25 @@
     +65 9339 2866 \textbar\
     \href{https://github.com/xyliew25}{GitHub} \textbar\
     \href{https://linkedin.com/in/xyliew}{LinkedIn} \\
-
-    \emph{*Required to serve a 3-year bond under the MOE Tuition Grant.
-    EP Eligibility Letter available.}
 \end{center}
 
-\section*{EDUCATION}
-\vspace{-12pt}
+\section*{EXPERIENCE}
 \rule{\textwidth}{3pt}
-\textbf{National University of Singapore (NUS)} \hfill \textbf{Aug 2020 - June 2024}
+\textbf{Software Engineer (Full Stack), Inland Revenue Authority of Singapore (IRAS), Singapore}
+\hfill \textbf{Aug 2024 - Present}
 \begin{itemize}
-    \item Bachelor of Computing (Honours) in Computer Science
-    \item CAP: 4.41 / 5.0
+    \item Develop Grants Disbursement System features in IRIN3 tax administration system, 
+    serving $\sim$3.5 million taxpayers.
+    \item Build backend .NET microservices with Kafka-based communication and batch jobs processing $\sim$2 million records, 
+    and microfrontends in Angular.
+    \item Write unit tests, and perform integration and performance tests to maintain code quality and system reliability.
+    \item Liaise with UX designers and end users to translate requirements into robust, user-centric solutions.
+    \item Present features to stakeholders across domains, including users, vendors, and internal team demos.
+    \item Leverage VS Code Copilot for development to boost productivity and code quality.
+    \item Pursue continuous learning through Azure and DataCamp certifications.
 \end{itemize}
 
-\section*{EXPERIENCE}
-\vspace{-12pt}
-\rule{\textwidth}{3pt}
-\textbf{Student Researcher (Explicit-Control Evaluator for Java), Source Academy, Singapore}
+\noindent \textbf{Student Researcher (Explicit-Control Evaluator for Java), Source Academy, Singapore}
 \hfill \textbf{Aug 2023 - Apr 2024}
 \begin{itemize}
     \item Developed and integrated a Java program visualizer for
@@ -55,26 +60,24 @@
     feature enhancements, new features, and data migration after a one-week onboarding period.
 \end{itemize}
 
-\section*{TEAM PROJECTS}
-\vspace{-12pt}
+\section*{EDUCATION}
 \rule{\textwidth}{3pt}
-\textbf{Covid-19 Analysis on Twitter and Mastodon}
-\hfill \textbf{Apr 2023 - June 2023}
+\textbf{National University of Singapore (NUS)} \hfill \textbf{Aug 2020 - June 2024}
 \begin{itemize}
-    \item Collaborated on a React application to analyze big data stored in CouchDB,
-    deployed via Ansible on the UniMelb Research Cloud.
-    \item Managed the frontend using D3 for dynamic data visualization.
+    \item Bachelor of Computing (Honours) in Computer Science, CAP: 4.41 / 5.0.
+    \item Student exchange at University of Melbourne, Australia.
 \end{itemize}
 
-\noindent \textbf{PeerPrep}
-\hfill \textbf{Aug 2022 - Nov 2022}
+\section*{SKILLS}
+\rule{\textwidth}{3pt}
 \begin{itemize}
-    \item Developed a technical interview preparation website using React.js, microservices,
-    NGINX API gateway, and GitHub Actions for GCP CI/CD.
-    \item Implemented real-time matching features using WebSocket and Redis.
+    \item Techstack: .NET, Angular, SQL, Git, Docker, HTML/CSS/JS, Java, React, Python, C/C++, Node.js
+    \item Languages: English (fluent), Mandarin (fluent), Malay (intermediate), Cantonese (intermediate)
 \end{itemize}
 
-\noindent \textbf{Redesigning Pick-Up Drop-Off Points and Digital Services for Autonomous Vehicles}
+\section*{PROJECTS}
+\rule{\textwidth}{3pt}
+\textbf{Redesigning Pick-Up Drop-Off Points and Digital Services for Autonomous Vehicles}
 \hfill \textbf{Aug 2022 - Nov 2022}
 \begin{itemize}
     \item Worked with Industrial Design and Psychology majors through
@@ -93,30 +96,21 @@
     overcoming initial communication challenges.
 \end{itemize}
 
-\section*{SKILLS}
-\vspace{-12pt}
+\section*{INTERESTS}
 \rule{\textwidth}{3pt}
+\textbf{Performer, NUS Piano Ensemble (Alumni)}
+\hfill \textbf{Aug 2020 - Present}
 \begin{itemize}
-    \item \textbf{Proficient:} HTML/CSS/JS, Java, C/C++, Python, React, SQL, Git/GitHub
-    \item \textbf{Basic:} C\#, Go, Rust, Node.js, Angular, Docker
+    \item Performed in various concerts, including flagship concert TOUCH and alumni concert TOUCHED at Esplanade.
+    \item Served in EXCO Productions Manager for 2 years, managing logistics and concert backstage.
 \end{itemize}
 
-\section*{SIDE INTERESTS}
-\vspace{-12pt}
-\rule{\textwidth}{3pt}
-\textbf{Member, NUS Students' Community Service Club}
+\noindent \textbf{Volunteer, Various Community Services}
 \hfill \textbf{Dec 2023 - Present}
 \begin{itemize}
-    \item Volunteer activities include helping elderly residents with chores, chatting,
+    \item Volunteered under IRAS with Meals-on-Wheels, packing food donations, and at Willing Hearts community kitchen.
+    \item Volunteered under NUS Students' Community Service Club, helping elderly residents with chores, chatting,
     and technical assistance.
-\end{itemize}
-
-\noindent \textbf{Active Performer and Productions Manager, NUS Piano Ensemble}
-\hfill \textbf{Aug 2020 - Apr 2024}
-\begin{itemize}
-    \item Performed in various concerts, including flagship concert TOUCH at
-    Esplanade Recital Studio.
-    \item Served in EXCO for 2 years, managing logistics and concert backstage.
 \end{itemize}
 
 \end{document}
